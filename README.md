@@ -5,12 +5,12 @@ This dataset contains the observational and experimental data described in the m
 Snour Rahimi[a], Julia Gonzalez[a], Bruno Faivre[b], Célia Sineau[b], Mathilde Lejeune[c], Thierry Boulinier[c], Sara Mouiller[d], Clémence Galon[d], Stéphanie Etienne[e], Younjung Kim[f], Laure Bournez[e], Raphaëlle Métras [a]
 
 # AFFILIATIONS 
-[1] Sorbonne Université, INSERM, Sorbonne Public Health Institute (SPH), F75012, Paris, France
-[2] Université Bourgogne Europe, CNRS, Biogéosciences UMR 6282, 21000 Dijon, France
-[3] Centre d'Écologie Fonctionnelle et Évolutive, UMR 5175, CNRS, Université de Montpellier, IRD, EPHE, Montpellier, France
-[4] ANSES, INRAE, École Nationale Vétérinaire d'Alfort, UMR BIPAR, Laboratoire de Santé Animale, Maison-Alfort, France
-[5] ANSES, Nancy Laboratory for Rabies and Wildlife, Malzéville, France
-[6] Department of Statistics, University of Oxford, Oxford, United Kingdom
+[a] Sorbonne Université, INSERM, Sorbonne Public Health Institute (SPH), F75012, Paris, France
+[b] Université Bourgogne Europe, CNRS, Biogéosciences UMR 6282, 21000 Dijon, France
+[c] Centre d'Écologie Fonctionnelle et Évolutive, UMR 5175, CNRS, Université de Montpellier, IRD, EPHE, Montpellier, France
+[d] ANSES, INRAE, École Nationale Vétérinaire d'Alfort, UMR BIPAR, Laboratoire de Santé Animale, Maison-Alfort, France
+[e] ANSES, Nancy Laboratory for Rabies and Wildlife, Malzéville, France
+[f] Department of Statistics, University of Oxford, Oxford, United Kingdom
 
 # ETHICS STATEMENT: 
 Bird capture and blood sampling were conducted under license from the Centre de Recherches sur la Biologie des Populations d'Oiseaux (CRBPO, Bruno Faivre permit No. 1073).
