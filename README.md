@@ -13,7 +13,7 @@ Snour Rahimi[a], Julia Gonzalez[a], Bruno Faivre[b], Célia Sineau[b], Mathilde 
 [f] Department of Statistics, University of Oxford, Oxford, United Kingdom
 
 # ETHICS STATEMENT: 
-Bird capture and blood sampling were conducted under license from the Centre de Recherches sur la Biologie des Populations d'Oiseaux (CRBPO, Bruno Faivre permit No. 1073).
+Bird capture and blood sampling were conducted under license from the Centre de Recherches sur la Biologie des Populations d'Oiseaux (CRBPO, BF permit No. 1073).
 
 # FUNDING INFORMATION:
 This study was carried out as part of the MoZArt project of the Agence Nationale de la Recherche JCJC, grant number ANR-22-CE35-0003, the project "Des Hommes et Des Arbres" (DHDA) supported by the French government through its program "Plan d'Investissement d'Avenir - Territoire d'Innovation", and the Metropole du Grand Nancy (Grant No. 7434). 
