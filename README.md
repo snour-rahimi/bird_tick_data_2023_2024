@@ -1,4 +1,4 @@
-# bird_tick_data_2023_2024
+# Data from: Exposure of passerine birds to Borrelia burgdorferi sensu lato in northeast France: insights from two field studies
 This dataset contains the observational and experimental data described in the manuscript "Exposure of passerine birds to Borrelia burgdorferi sensu lato in northeast France: insights from two field studies". Funded by French National Research Agency [ANR-22-CE35-0003].
 
 # AUTHORS 
